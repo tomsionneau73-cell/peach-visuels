@@ -12,26 +12,27 @@ def page(name, w, h, body, extra_css=''):
 P = []
 ARROW = '<svg width="{w}" height="{h}" viewBox="0 0 100 60" style="position:absolute;{pos}"><path d="{d}" fill="none" stroke="{c}" stroke-width="4" stroke-linecap="round"/><path d="{hd}" fill="none" stroke="{c}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
-# ---------- A. 23h12 — éditorial magazine ----------
-P.append(page('A_23h12', 1080, 1350, """
+# ---------- A. L'équipe 1/3 — Tom (éditorial magazine) ----------
+P.append(page('A_equipe_tom', 1080, 1350, """
 <div class="abs" style="inset:0;background:var(--cream)"></div>
 <div class="abs" style="left:48px;top:150px;width:984px;height:1000px;overflow:hidden">
   <img class="cover" src="img/tom_bar.jpg" style="object-position:50% 72%;filter:saturate(1.05) contrast(1.04)">
-  <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(3,34,76,0) 55%,rgba(3,34,76,.75) 100%)"></div>
+  <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(3,34,76,0) 45%,rgba(3,34,76,.85) 100%)"></div>
 </div>
 <div class="abs" style="left:48px;right:48px;top:44px;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--navy);padding-bottom:14px">
-  <div style="font-weight:900;font-size:64px;letter-spacing:-2px;color:var(--navy);line-height:.8">23H12</div>
-  <div style="text-align:right;font-weight:600;font-size:19px;letter-spacing:3px;color:var(--navy);line-height:1.35">LE CARNET DES SOIRÉES<br><span style="color:var(--rust)">N°01 · DÉC. 2026</span></div>
+  <div style="font-weight:900;font-size:64px;letter-spacing:-2px;color:var(--navy);line-height:.8">L’ÉQUIPE</div>
+  <div style="text-align:right;font-weight:600;font-size:19px;letter-spacing:3px;color:var(--navy);line-height:1.35">ILS SONT TROIS<br><span style="color:var(--peach-d,#E8875A)">PORTRAIT 1/3</span></div>
 </div>
-<div class="abs" style="left:96px;bottom:225px;width:900px;color:var(--cream)">
-  <div style="font-family:Serif;font-style:italic;font-size:44px;line-height:1;color:var(--peach);margin-bottom:10px">Dernière manche.</div>
-  <div style="font-weight:900;font-size:92px;line-height:.9;letter-spacing:-3px;text-transform:uppercase">Plus personne<br>n'est assis.</div>
+<div class="abs" style="left:96px;bottom:200px;width:900px;color:var(--cream)">
+  <div style="font-family:Serif;font-style:italic;font-size:46px;line-height:1;color:var(--peach);margin-bottom:6px">Au micro depuis 2016.</div>
+  <div style="font-weight:900;font-size:170px;line-height:.85;letter-spacing:-6px">TOM</div>
+  <div style="font-weight:600;font-size:26px;letter-spacing:3px;margin-top:14px">DIRECTEUR EXÉCUTIF · RELATION CLIENT</div>
 </div>
 <div class="abs" style="left:48px;right:48px;bottom:44px;display:flex;justify-content:space-between;align-items:center;color:var(--navy)">
-  <div style="font-weight:600;font-size:20px;letter-spacing:3px">SOIRÉE EN BAR · BORDEAUX</div>
+  <div style="font-weight:600;font-size:20px;letter-spacing:3px">PEACH PRODUCTION · BORDEAUX</div>
   <img src="img/LOGO_BLEU_PEACH_PROD.svg" style="height:58px">
 </div>
-<div class="abs" style="right:84px;top:182px;width:150px;height:150px;border-radius:50%;background:var(--peach);display:flex;align-items:center;justify-content:center;transform:rotate(12deg);text-align:center;font-weight:900;font-size:26px;line-height:1.05;color:var(--navy);box-shadow:0 6px 18px rgba(0,0,0,.25)">PRIS<br>SUR LE<br>VIF</div>
+<div class="abs" style="right:84px;top:182px;width:170px;height:170px;border-radius:50%;background:var(--peach);display:flex;align-items:center;justify-content:center;transform:rotate(12deg);text-align:center;font-weight:900;font-size:23px;line-height:1.1;color:var(--navy);box-shadow:0 6px 18px rgba(0,0,0,.25)">C’EST LUI<br>QUI VOUS<br>RÉPOND</div>
 """))
 
 # ---------- B. En chantier — collage / scrapbook (carrousel) ----------
@@ -41,24 +42,22 @@ P.append(page('B1_chantier', 1080, 1350, f"""
   <div style="background:var(--navy);color:var(--cream);font-weight:900;font-size:118px;letter-spacing:-4px;padding:6px 26px 14px;line-height:1">EN CHANTIER</div>
   <div class="hand" style="font-size:52px;color:var(--rust);margin:10px 0 0 18px">avant le show, côté coulisses</div>
 </div>
-<div class="polaroid" style="left:70px;top:390px;width:470px;height:640px;transform:rotate(-5deg)"><img src="img/spark.jpg" style="object-position:50% 40%"><div class="hand" style="position:absolute;bottom:14px;left:22px;font-size:40px">étincelles froides : testées ✓</div></div>
-<div class="polaroid" style="left:520px;top:330px;width:480px;height:360px;transform:rotate(4deg)"><img src="img/stage_logo.jpg"><div class="hand" style="position:absolute;bottom:14px;left:22px;font-size:40px">la scène prend forme…</div></div>
-<div class="polaroid" style="left:560px;top:760px;width:420px;height:470px;transform:rotate(-2deg)"><img src="img/fog.jpg" style="object-position:50% 35%"><div class="hand" style="position:absolute;bottom:14px;left:22px;font-size:40px">fumée : réglée (on pense)</div></div>
-<div class="tape" style="left:180px;top:370px;width:200px;transform:rotate(-12deg)"></div>
-<div class="tape" style="left:690px;top:305px;width:170px;transform:rotate(6deg)"></div>
-<div class="tape" style="left:700px;top:745px;width:180px;transform:rotate(-8deg)"></div>
+<div class="polaroid" style="left:60px;top:400px;width:520px;height:700px;transform:rotate(-5deg)"><img src="img/projo.jpg" style="object-position:50% 40%"><div class="hand" style="position:absolute;bottom:14px;left:22px;font-size:40px">projos : on vise juste</div></div>
+<div class="polaroid" style="left:520px;top:470px;width:500px;height:640px;transform:rotate(4deg)"><img src="img/fogfill.jpg" style="object-position:35% 50%"><div class="hand" style="position:absolute;bottom:14px;left:22px;font-size:40px">le plein de fumée, fait.</div></div>
+<div class="tape" style="left:200px;top:378px;width:200px;transform:rotate(-12deg)"></div>
+<div class="tape" style="left:680px;top:448px;width:180px;transform:rotate(6deg)"></div>
 <img src="img/PEACH_ORANGE.svg" class="abs" style="right:60px;top:70px;width:120px;transform:rotate(14deg)">
 <div class="hand abs" style="left:110px;bottom:60px;font-size:46px">glisse pour voir l'envers du décor →</div>
 """))
-for i,(img,pos,cap,rot) in enumerate([('spark2','50% 45%','Quelques secondes d’étincelles…<br>et beaucoup de réglages avant.',-3),('fogred','50% 30%','La fumée, c’est comme le sel :<br>la bonne dose ou rien.',2),('stage_lit','50% 50%','Et quand tout s’allume…<br>on peut ouvrir les portes.',-2)]):
-    w,h=(860,980) if img!='stage_lit' else (900,620)
-    top=150 if img!='stage_lit' else 300
+for i,(img,pos,cap,rot) in enumerate([('spark2','50% 45%','Quelques secondes d’étincelles…<br>et beaucoup de réglages avant.',-3),('fogred','50% 30%','La fumée, c’est comme le sel :<br>la bonne dose ou rien.',2),('show_blue','50% 30%','Et le soir venu…<br>place au spectacle.',-2)]):
+    w,h=(860,980) if img!='show_blue' else (860,980)
+    top=150
     P.append(page(f'B{i+2}_chantier',1080,1350,f"""
 <div class="abs paper grain" style="inset:0"></div>
 <div class="polaroid" style="left:{(1080-w)//2}px;top:{top}px;width:{w}px;height:{h}px;transform:rotate({rot}deg)"><img src="img/{img}.jpg" style="object-position:{pos}"></div>
 <div class="tape" style="left:{(1080-w)//2+60}px;top:{top-22}px;width:230px;transform:rotate(-9deg)"></div>
 <div class="tape" style="right:{(1080-w)//2+50}px;top:{top-18}px;width:200px;transform:rotate(7deg)"></div>
-<div class="hand abs" style="left:110px;bottom:{90 if img!='stage_lit' else 200}px;font-size:58px;transform:rotate(-1.5deg)">{cap}</div>
+<div class="hand abs" style="left:110px;bottom:90px;font-size:58px;transform:rotate(-1.5deg)">{cap}</div>
 <div class="abs" style="right:70px;bottom:70px;font-weight:900;font-size:22px;letter-spacing:4px;color:var(--rust)">EN CHANTIER · {i+2}/4</div>
 """))
 
@@ -107,25 +106,26 @@ P.append(page('C4_concept', 1080, 1350, f"""
 # ---------- D. Story Avant / Après (collage) ----------
 P.append(page('D_story_avantapres', 1080, 1920, """
 <div class="abs paper grain" style="inset:0"></div>
-<div class="abs" style="left:70px;top:150px;font-weight:900;font-size:120px;letter-spacing:-4px;color:var(--navy);line-height:.85">AVANT<br><span style="color:var(--rust)">/ APRÈS</span></div>
-<div class="polaroid" style="left:90px;top:470px;width:900px;height:600px;transform:rotate(-3deg)"><img src="img/stage_empty.jpg"></div>
-<div class="polaroid" style="left:90px;top:1120px;width:900px;height:600px;transform:rotate(2deg)"><img src="img/stage_lit.jpg"></div>
+<div class="abs" style="left:70px;top:150px;font-weight:900;font-size:120px;letter-spacing:-4px;color:var(--navy);line-height:.85">AVANT<br><span style="color:var(--rust)">/ PENDANT</span></div>
+<div class="polaroid" style="left:90px;top:470px;width:900px;height:600px;transform:rotate(-3deg)"><img src="img/salon.jpg" style="object-position:40% 55%"></div>
+<div class="polaroid" style="left:90px;top:1120px;width:900px;height:600px;transform:rotate(2deg)"><img src="img/spectacle_salon2.jpg" style="object-position:40% 35%"></div>
 <div class="tape" style="left:420px;top:448px;width:240px;transform:rotate(-6deg)"></div>
 <div class="tape" style="left:430px;top:1098px;width:240px;transform:rotate(5deg)"></div>
-<div class="hand abs" style="left:150px;top:1000px;font-size:64px;transform:rotate(-3deg)">le montage</div>
-<div class="hand abs" style="left:150px;top:1650px;font-size:64px;color:var(--rust);transform:rotate(2deg)">l’allumage ✨</div>
+<div class="hand abs" style="left:150px;top:1000px;font-size:64px;transform:rotate(-3deg)">le décor, vide</div>
+<div class="hand abs" style="left:150px;top:1650px;font-size:64px;color:var(--rust);transform:rotate(2deg)">le spectacle ✨</div>
 <img src="img/PEACH_ORANGE.svg" class="abs" style="right:80px;top:150px;width:150px;transform:rotate(12deg)">
+<div class="abs" style="left:90px;right:90px;bottom:70px;background:var(--navy);color:var(--cream);border-radius:26px;padding:22px 30px;font-weight:800;font-size:30px;line-height:1.25">La réponse : on le retrouve dans <span style="color:var(--peach)">Nous</span> et dans <span style="color:var(--peach)">Mes Amours, Mes Amis, Mes Écrits</span>.</div>
 """))
 
 # ---------- E. Story Devine ce qu'on prépare (collage) ----------
 P.append(page('E_story_devine', 1080, 1920, """
 <div class="abs" style="inset:0;background:var(--navy)"></div>
 <div class="abs" style="left:60px;right:60px;top:540px;height:820px;overflow:hidden;transform:rotate(-2deg);clip-path:polygon(0 3%,8% 0,20% 2%,33% 0,47% 3%,60% 0,74% 2%,88% 0,100% 3%,98% 50%,100% 97%,86% 100%,72% 97%,58% 100%,44% 97%,30% 100%,16% 98%,0 100%,2% 50%)">
-  <img class="cover" src="img/salon.jpg" style="object-position:35% 50%;filter:saturate(.9) contrast(1.05)">
+  <img class="cover" src="img/decor3.jpg" style="object-position:55% 45%;filter:saturate(.95) contrast(1.05)">
 </div>
-<div class="abs" style="left:70px;top:170px;color:var(--cream);font-weight:900;font-size:112px;letter-spacing:-4px;line-height:.86">DEVINE<br>CE QU'ON<br><span style="color:var(--peach)">PRÉPARE</span></div>
-<div class="hand abs" style="left:90px;top:1420px;font-size:70px;color:var(--butter);transform:rotate(-2deg)">indice : il y a un fauteuil.</div>
-<div class="abs" style="left:90px;bottom:200px;color:var(--cream);font-weight:600;font-size:30px;letter-spacing:2px;opacity:.85">RÉPONSE DANS QUELQUES JOURS 👀</div>
+<div class="abs" style="left:70px;top:170px;color:var(--cream);font-weight:900;font-size:112px;letter-spacing:-4px;line-height:.86">DANS QUEL<br>SPECTACLE<br><span style="color:var(--peach)">EST CE SALON ?</span></div>
+<div class="hand abs" style="left:90px;top:1420px;font-size:70px;color:var(--butter);transform:rotate(-2deg)">indice : il y en a deux 👀</div>
+<div class="abs" style="left:90px;bottom:200px;color:var(--cream);font-weight:600;font-size:30px;letter-spacing:2px;opacity:.85">RÉPONSE EN STORY DANS 2 JOURS</div>
 """))
 
 # ---------- F. Story Joue avec nous (graphique) ----------
