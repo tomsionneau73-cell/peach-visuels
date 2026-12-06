@@ -16,7 +16,7 @@ ARROW = '<svg width="{w}" height="{h}" viewBox="0 0 100 60" style="position:abso
 P.append(page('A_equipe_tom', 1080, 1350, """
 <div class="abs" style="inset:0;background:var(--cream)"></div>
 <div class="abs" style="left:48px;top:150px;width:984px;height:1000px;overflow:hidden">
-  <img class="cover" src="img/tom_bar.jpg" style="object-position:50% 72%;filter:saturate(1.05) contrast(1.04)">
+  <img class="cover" src="img/tom_portrait.jpg" style="object-position:50% 25%;filter:saturate(1.05) contrast(1.04)">
   <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(3,34,76,0) 45%,rgba(3,34,76,.85) 100%)"></div>
 </div>
 <div class="abs" style="left:48px;right:48px;top:44px;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--navy);padding-bottom:14px">
